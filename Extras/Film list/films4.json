@@ -1,0 +1,179 @@
+[
+ {
+  "id": "tt0010323",
+  "title": "The Cabinet of Dr. Caligari",
+  "year": 1920,
+  "item": "NightOfTheLivingDeadwithSpanishSubtitles",
+  "file": "TheCabinetOfDrCaligari_SpanishSubs_512kb.mp4",
+  "w": 320,
+  "h": 240,
+  "bytes": 310244796,
+  "minutes": 72,
+  "rights": "Public domain",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Thriller"
+  ],
+  "rating": "8.0",
+  "kbps": 578,
+  "audio": "aac"
+ },
+ {
+  "id": "tt0012349",
+  "title": "The Kid",
+  "year": 1921,
+  "item": "IdahoKid",
+  "file": "Idaho Kid.mp4",
+  "w": 640,
+  "h": 480,
+  "bytes": 573982015,
+  "minutes": 60,
+  "rights": "Public domain",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Family"
+  ],
+  "rating": "8.2",
+  "kbps": 1277,
+  "audio": "aac"
+ },
+ {
+  "id": "tt0006864",
+  "title": "Intolerance",
+  "year": 1916,
+  "item": "Intolerance",
+  "file": "Intolerance_512kb.mp4",
+  "w": 320,
+  "h": 240,
+  "bytes": 680249262,
+  "minutes": 176,
+  "rights": "Public domain",
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "rating": "7.6",
+  "kbps": 514,
+  "audio": null
+ },
+ {
+  "id": "tt0038494",
+  "title": "Dressed to Kill",
+  "year": 1946,
+  "item": "dressed_to_kill",
+  "file": "dressed_to_kill.mp4",
+  "w": 640,
+  "h": 480,
+  "bytes": 447136720,
+  "minutes": 72,
+  "rights": "Public domain",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Mystery"
+  ],
+  "rating": "6.8",
+  "kbps": 834,
+  "audio": "aac"
+ },
+ {
+  "id": "tt0035317",
+  "title": "Sherlock Holmes and the Secret Weapon",
+  "year": 1942,
+  "item": "secret_weapon",
+  "file": "sherlock_holmes_and_the_secret_weapon.mp4",
+  "w": 640,
+  "h": 480,
+  "bytes": 425209362,
+  "minutes": 68,
+  "rights": "Public domain",
+  "genres": [
+   "Adventure",
+   "Crime",
+   "Drama"
+  ],
+  "rating": "6.5",
+  "kbps": 836,
+  "audio": "aac"
+ },
+ {
+  "id": "tt0046969",
+  "title": "The Fast and the Furious",
+  "year": 1954,
+  "item": "TheFastandtheFuriousJohnIreland1954goofyrip",
+  "file": "TheFastandtheFuriousJohnIreland1954goofyrip.mp4",
+  "w": 640,
+  "h": 480,
+  "bytes": 453457956,
+  "minutes": 73,
+  "rights": "Public domain",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Film-Noir"
+  ],
+  "rating": "5.4",
+  "kbps": 833,
+  "audio": "aac"
+ },
+ {
+  "id": "tt0023369",
+  "title": "Rain",
+  "year": 1932,
+  "item": "rain1932",
+  "file": "Rain.mp4",
+  "w": 540,
+  "h": 360,
+  "bytes": 585084957,
+  "minutes": 94,
+  "rights": "Public domain",
+  "genres": [
+   "Drama"
+  ],
+  "rating": "6.9",
+  "kbps": 833,
+  "audio": "aac"
+ },
+ {
+  "id": "tt1172203",
+  "title": "Sita Sings the Blues",
+  "year": 2008,
+  "item": "Sita_Sings_the_Blues",
+  "file": "Sita_Sings_the_Blues_720p.mp4",
+  "w": 1280,
+  "h": 720,
+  "bytes": 2594195433,
+  "minutes": 82,
+  "rights": "Creative Commons",
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Fantasy"
+  ],
+  "rating": "7.6",
+  "kbps": 4243,
+  "audio": "aac"
+ },
+ {
+  "id": "tt0013257",
+  "title": "Häxan",
+  "year": 1922,
+  "item": "haxan-1922_202312",
+  "file": "Häxan (1922).mp4",
+  "w": 648,
+  "h": 480,
+  "bytes": 645051270,
+  "minutes": 106,
+  "rights": "Public domain",
+  "genres": [
+   "Documentary",
+   "Fantasy",
+   "Horror"
+  ],
+  "rating": "7.6",
+  "kbps": 813,
+  "audio": "aac"
+ }
+]
